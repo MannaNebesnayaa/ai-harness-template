@@ -1,0 +1,29 @@
+# ── AI-харнес: коммитим для команды ─────────────────────────────
+# По умолчанию игнорируем содержимое .claude, затем разрешаем харсен-часть.
+.claude/*
+!.claude/settings.json
+!.claude/PROJECT_MAP.md
+!.claude/feature-index.md
+!.claude/rules/
+!.claude/agents/
+!.claude/commands/
+!.claude/scripts/
+!.claude/references/
+!.claude/hooks/
+# Персональное/локальное остаётся игнорируемым через .claude/*:
+#   .claude/tasks/  и  .claude/settings.local.json
+
+# ── Персональные рабочие файлы ──────────────────────────────────
+.cursor/
+meetings/
+notes/
+backlog.md
+todo_backlog.md
+claude-proxy.pac
+USEFULL_URLS.md
+
+# ── Секреты / локальный MCP (не в git; коммитим только .mcp.json.example) ──
+.mcp.json
+
+# ── Шум ОС ──────────────────────────────────────────────────────
+.DS_Store
